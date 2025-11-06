@@ -1,0 +1,125 @@
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+html,body{
+    width: 100%;
+    height:100%;
+}
+
+#main{
+    width:100%;
+    height:100%;
+    display:flex;
+    align-items:center;
+    justify-content:center;
+    margin-left:50px;
+
+    /* background-color:#031273; */
+    /* background-color:#1F6849;
+    padding:50px;
+    flex-direction: column; */
+   /* display: flex; */
+}
+
+
+/* h1{
+    color:white;
+    /* background-color: #E1EF6A; */
+   // font
+//} */
+
+/* .hula{
+    font-family:"Gilroy";
+    color:green;
+    background-color: black;
+   
+} */
+
+/* h4{
+    text-transform: uppercase;
+    /* background:red; */
+//} */
+
+/* #main{
+
+}
+
+input{
+    display:block;
+}
+
+#btnn{
+    padding: 12px 22px;
+    background-color: red;
+    color: white;
+     border-radius: 30px;
+     font-weight:600;
+} */
+
+/* #main #btnn:hover{
+    background-color:blue;
+
+}
+
+.card{
+    max-width:300px;
+    color:#fff;
+    display:inline-block;
+    padding:30px;
+    border-radius:10px;
+    border: 1px solid; 
+    margin-top: 40px;
+ } */
+
+ /* .profile {
+    width: 60px;
+    height:60px;
+    background-color: white;
+    border-radius:50%;
+    margin-bottom: 20px;
+    overflow:hidden;
+ } */
+
+ /* .profile img{
+    width:100%;
+    height:100;
+    object-fit:cover;
+    border-radius: 50%; 
+
+ } */
+
+ 
+/* .profile img {
+    width: 100%;
+    height: 100%;          /* Use % or px */
+    //object-fit: cover;     /* Common choice for profile images */
+    //border-radius: 50%;    Optional: makes it circular
+//} */
+/* 
+
+ .card h5{
+    margin-top: 5px;
+
+ }
+
+ .card p{
+    font-size: 12px;
+    margin-top: 10px;
+ } */
+
+// #abcd{
+/* 
+    position: absolute;
+
+    width: 400px;
+    height:400px;
+    background-color:red;
+    transition: all cubic-bezier(0.19,1,0.22,1) 1s;
+ }
+ body{
+    position: relative;
+    overflow: hidden;
+ } */ 
